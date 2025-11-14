@@ -1,0 +1,14 @@
+[Unit]
+Description=Messaging Script
+After=network.target
+
+[Service]
+Type=simple
+ExecStart=/home/vboxuser/Desktop/Capstone-Group-07/rabbitmq/start-messenger.sh
+WorkingDirectory=/home/vboxuser/Desktop/Capstone-Group-07/rabbitmq
+Restart=on-failure
+User=vboxuser
+Group=vboxuser
+
+[Install]
+WantedBy=multi-user.target
